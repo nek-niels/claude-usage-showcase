@@ -2751,34 +2751,52 @@
       "totalTokens": 24646934
     },
     {
-      "cacheCreationTokens": 63035,
-      "cacheReadTokens": 124651,
+      "cacheCreationTokens": 6937145,
+      "cacheReadTokens": 190015952,
       "date": "2026-12-14",
-      "inputTokens": 6,
+      "inputTokens": 3426,
       "modelBreakdowns": [
         {
-          "cacheCreationTokens": 63035,
-          "cacheReadTokens": 124651,
-          "cost": 0.5539341999999998,
-          "inputTokens": 6,
+          "cacheCreationTokens": 5149496,
+          "cacheReadTokens": 127563257,
+          "cost": 76.44442140000008,
+          "inputTokens": 2608,
           "modelName": "claude-opus-5-5",
-          "outputTokens": 1235
+          "outputTokens": 810663
+        },
+        {
+          "cacheCreationTokens": 867694,
+          "cacheReadTokens": 12987957,
+          "cost": 20.957655400000007,
+          "inputTokens": 290,
+          "modelName": "claude-fable-5-2",
+          "outputTokens": 192071
+        },
+        {
+          "cacheCreationTokens": 919955,
+          "cacheReadTokens": 49464738,
+          "cost": 11.423739799999995,
+          "inputTokens": 528,
+          "modelName": "claude-sonnet-5-5",
+          "outputTokens": 279639
         }
       ],
       "modelsUsed": [
-        "claude-opus-5-5"
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-fable-5-2"
       ],
-      "outputTokens": 1235,
-      "totalCost": 0.5539341999999998,
-      "totalTokens": 188927
+      "outputTokens": 1282373,
+      "totalCost": 108.82581660000007,
+      "totalTokens": 198238896
     }
   ],
   "totals": {
-    "cacheCreationTokens": 770759425,
-    "cacheReadTokens": 21732935100,
-    "inputTokens": 384507,
-    "outputTokens": 139490499,
-    "totalCost": 10593.061322549993,
-    "totalTokens": 22643569531
+    "cacheCreationTokens": 777633535,
+    "cacheReadTokens": 21922826401,
+    "inputTokens": 387927,
+    "outputTokens": 140771637,
+    "totalCost": 10701.333204949993,
+    "totalTokens": 22841619500
   }
 }
